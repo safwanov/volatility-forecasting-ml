@@ -1,8 +1,10 @@
 # Prévision de la volatilité financière par Machine Learning
 
-Projet de fin d'études (Licence Mathématiques et Informatique, FST d'Al Hoceima, 2025-2026).
+Projet de fin d'études. Licence Mathématiques et Informatique, Faculté des Sciences et Techniques d'Al Hoceima, Université Abdelmalek Essaâdi, 2025-2026.
 
-Le projet prévoit la volatilité de deux actifs (TSLA et SPY) avec des modèles de Machine Learning, puis utilise ces prévisions pour répartir un portefeuille entre les actifs.
+Le projet prévoit la volatilité de deux actifs, TSLA et SPY, avec plusieurs modèles de Machine Learning, puis se sert de ces prévisions pour répartir un portefeuille entre les deux actifs.
+
+Ce travail a ensuite été repris dans une version orientée ingénierie de données, où le même cas d'usage tourne sous forme de pipeline : [market-volatility-lakehouse](https://github.com/safwanov/market-volatility-lakehouse).
 
 ## Méthode
 
@@ -10,17 +12,38 @@ Le projet prévoit la volatilité de deux actifs (TSLA et SPY) avec des modèles
 - **Variables** : rendements, volatilité historique, indicateurs RSI et MACD
 - **Modèles comparés** : régression linéaire, Ridge, Random Forest, modèle d'ensemble (Voting Regressor)
 - **Évaluation** : erreur quadratique moyenne (MSE)
-- **Allocation** : pondération inverse de la volatilité (plus un actif est volatil, moins il pèse dans le portefeuille)
+- **Allocation** : pondération inverse de la volatilité, plus un actif est volatil, moins il pèse dans le portefeuille
 - **Performance de la stratégie** : ratios de Sharpe, Sortino et Calmar
 
 ## Résultats
 
-![Comparaison des modèles](graphique1_comparaison.png)
+Comparaison des modèles :
 
-![Évolution du capital](graphique5_capital_rf.png)
+![Comparaison des modèles](figures/graphique1_comparaison.png)
 
-Les autres graphiques (régression linéaire, Ridge, Random Forest) sont dans le dépôt.
+Évolution du capital avec le modèle Random Forest :
 
+![Évolution du capital](figures/graphique5_capital_rf.png)
+
+Les trois autres graphiques, la régression linéaire, le Ridge et le Random Forest, sont dans le dossier `figures`.
+
+## Contenu du dépôt
+
+| Fichier | Contenu |
+|---|---|
+| `projet_pfe_V2.ipynb` | Le projet complet : collecte, variables, modèles, évaluation et allocation |
+| `figures/` | Les cinq graphiques produits par le notebook |
+
+## Comment l'ouvrir
+
+Le projet tient dans un seul notebook. Il faut Python avec `pandas`, `numpy`, `scikit-learn`, `matplotlib` et `yfinance` :
+
+```bash
+pip install pandas numpy scikit-learn matplotlib yfinance jupyter
+jupyter notebook projet_pfe_V2.ipynb
+```
+
+Le notebook télécharge lui-même les données de marché, il n'y a donc rien à préparer avant.
 
 ## Technologies
 
@@ -28,4 +51,12 @@ Python · pandas · NumPy · scikit-learn · matplotlib · yfinance · Jupyter
 
 ## Auteur
 
-sazerov
+**Safwan El Habnouni** (safwanov)
+
+- Portfolio : [safwanelhabnouni.com](https://safwanelhabnouni.com)
+- LinkedIn : [safwan-el-habnouni](https://www.linkedin.com/in/safwan-el-habnouni-1a015243a/)
+- GitHub : [safwanov](https://github.com/safwanov)
+
+## Licence
+
+MIT, voir le fichier [LICENSE](LICENSE).
