@@ -1,10 +1,26 @@
 # Prévision de la volatilité financière par Machine Learning
 
-Projet de fin d'études. Licence Mathématiques et Informatique, Faculté des Sciences et Techniques d'Al Hoceima, Université Abdelmalek Essaâdi, 2025-2026.
+[![Licence : MIT](https://img.shields.io/badge/Licence-MIT-yellow.svg)](LICENSE)
+![Python](https://img.shields.io/badge/Python-language-blue.svg)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-ML-orange.svg)
+![Jupyter](https://img.shields.io/badge/Jupyter-notebook-orange.svg)
+
+**Projet de fin d'études** · Licence Mathématiques et Informatique · Faculté des Sciences et Techniques d'Al Hoceima, Université Abdelmalek Essaâdi · 2025-2026
+
+> *Forecasting the volatility of two assets (TSLA and SPY) with several machine learning models, then using those forecasts to allocate a portfolio between them.*
 
 Le projet prévoit la volatilité de deux actifs, TSLA et SPY, avec plusieurs modèles de Machine Learning, puis se sert de ces prévisions pour répartir un portefeuille entre les deux actifs.
 
-Ce travail a ensuite été repris dans une version orientée ingénierie de données, où le même cas d'usage tourne sous forme de pipeline : [market-volatility-lakehouse](https://github.com/safwanov/market-volatility-lakehouse).
+## Ce que ce projet montre
+
+- **Une démarche complète**, de la donnée brute à la décision : collecte des prix, construction des variables, comparaison des modèles, puis allocation du portefeuille.
+- **Une comparaison honnête** : régression linéaire, Ridge, Random Forest et modèle d'ensemble, évalués sur la même base.
+- **Des variables construites à la main** : rendements, volatilité historique, RSI et MACD.
+- **Une évaluation financière, pas seulement statistique** : ratios de Sharpe, Sortino et Calmar, pour juger la stratégie et pas uniquement l'erreur du modèle.
+
+## Suite du projet
+
+Ce travail a ensuite été repris dans une version orientée ingénierie de données, où le même cas d'usage tourne sous forme de pipeline complet : [market-volatility-lakehouse](https://github.com/safwanov/market-volatility-lakehouse). Sa fiche détaillée est aussi sur mon portfolio : [safwanelhabnouni.com](https://safwanelhabnouni.com/project.html?id=lakehouse-volatilite).
 
 ## Méthode
 
